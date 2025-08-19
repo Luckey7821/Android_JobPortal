@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:id="@+id/cvLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Profile Image -->
+        <ImageView
+            android:id="@+id/ivProfileView"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_gravity="center"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="16dp"
+            android:src="@android:drawable/ic_menu_camera" />
+
+        <!-- All CV Fields -->
+        <TextView android:id="@+id/tvName" style="@style/CVFieldStyle"/>
+        <TextView android:id="@+id/tvFather" style="@style/CVFieldStyle"/>
+        <TextView android:id="@+id/tvMother" style="@style/CVFieldStyle"/>
+        <TextView android:id="@+id/tvPhone" style="@style/CVFieldStyle"/>
+        <TextView android:id="@+id/tvPresent" style="@style/CVFieldStyle"/>
+        <TextView android:id="@+id/tvPermanent" style="@style/CVFieldStyle"/>
+        <TextView android:id="@+id/tvIntro" style="@style/CVFieldStyle"/>
+        <TextView android:id="@+id/tvSkills" style="@style/CVFieldStyle"/>
+        <TextView android:id="@+id/tvEducation" style="@style/CVFieldStyle"/>
+        <TextView android:id="@+id/tvExperience" style="@style/CVFieldStyle"/>
+        <TextView android:id="@+id/tvProjectUrl" style="@style/CVFieldStyle"/>
+        <TextView android:id="@+id/tvNID" style="@style/CVFieldStyle"/>
+        <TextView android:id="@+id/tvGender" style="@style/CVFieldStyle"/>
+        <TextView android:id="@+id/tvReligion" style="@style/CVFieldStyle"/>
+        <TextView android:id="@+id/tvNationality" style="@style/CVFieldStyle"/>
+        <TextView android:id="@+id/tvRating" style="@style/CVFieldStyle"/>
+
+
+        <!-- ✅ Missing rating TextView -->
+        <TextView
+            android:id="@+id/tvRatingView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rating:"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:layout_marginTop="8dp" />
+
+        <!-- ✅ Missing download button -->
+        <Button
+            android:id="@+id/btnDownload"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="⬇️ Download CV"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#4CAF50"
+            android:textColor="#FFFFFF"
+            android:textAllCaps="false" />
+    </LinearLayout>
+</ScrollView>

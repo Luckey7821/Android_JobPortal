@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:text="🏢 All Companies"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <!-- Search Box -->
+    <EditText
+        android:id="@+id/etSearchCompany"
+        android:hint="🔍 Search by Name, Industry or Location"
+        android:padding="12dp"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/search_edit_text_bg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <!-- Clear Button -->
+    <Button
+        android:id="@+id/btnClearSearch"
+        android:text="❌ Clear "
+        android:layout_marginBottom="8dp"
+        android:backgroundTint="#FF6666"
+        android:textColor="#FFFFFF"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+
+    <ListView
+        android:id="@+id/lvCompanies"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:dividerHeight="8dp" />
+</LinearLayout>

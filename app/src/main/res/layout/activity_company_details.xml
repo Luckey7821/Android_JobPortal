@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:id="@+id/main"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Company Name -->
+        <EditText
+            android:id="@+id/etCompanyName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="🏢 Company Name"
+            android:inputType="text"
+            android:backgroundTint="#2196F3"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Email (Non-editable) -->
+        <EditText
+            android:id="@+id/etCompanyEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="📧 Email (Uneditable)"
+            android:enabled="false"
+            android:textColor="#757575"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Phone -->
+        <EditText
+            android:id="@+id/etCompanyPhone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="📞 Phone Number"
+            android:inputType="phone"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Website -->
+        <EditText
+            android:id="@+id/etCompanyWebsite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="🌐 Website"
+            android:inputType="textUri"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Industry -->
+        <Spinner
+            android:id="@+id/spinnerIndustry"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Company Size -->
+        <Spinner
+            android:id="@+id/spinnerSize"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Established Year -->
+        <EditText
+            android:id="@+id/etEstablishedYear"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="📅 Established Year"
+            android:inputType="number"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Location -->
+        <EditText
+            android:id="@+id/etCompanyLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="📍 Location"
+            android:inputType="text"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Description -->
+        <EditText
+            android:id="@+id/etCompanyDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="📝 Company Description"
+            android:inputType="textMultiLine"
+            android:minLines="4"
+            android:gravity="top"
+            android:layout_marginBottom="8dp" />
+
+        <!-- LinkedIn -->
+        <EditText
+            android:id="@+id/etCompanyLinkedIn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="🔗 LinkedIn (Optional)"
+            android:inputType="textUri"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Facebook -->
+        <EditText
+            android:id="@+id/etCompanyFacebook"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="📘 Facebook Page (Optional)"
+            android:inputType="textUri"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Registration Number -->
+        <EditText
+            android:id="@+id/etCompanyRegNo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="🔖 Registration Number (Optional)"
+            android:inputType="text"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Rating (readonly) -->
+
+        <EditText
+            android:id="@+id/etCompanyRating"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="⭐ Rating (Readonly)"
+            android:inputType="numberDecimal"
+            android:enabled="false"
+            android:textColor="#757575"
+            android:layout_marginBottom="16dp" />
+
+        <RatingBar
+            android:id="@+id/ratingBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:numStars="5"
+            android:stepSize="0.5"
+            android:rating="0"
+            android:isIndicator="false"
+            android:layout_marginBottom="16dp"
+            />
+
+        <Button
+            android:id="@+id/btnSubmitRating"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Submit Rating" />
+
+
+
+        <!-- Action Buttons -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:weightSum="3">
+
+            <Button
+                android:id="@+id/btnSaveCompany"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="💾 Save"
+                android:backgroundTint="#4CAF50"
+                android:textColor="#FFFFFF"
+                android:layout_marginEnd="4dp" />
+
+            <Button
+                android:id="@+id/btnUpdateCompany"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="✏️ Update"
+                android:backgroundTint="#03A9F4"
+                android:textColor="#FFFFFF"
+                android:layout_marginEnd="4dp" />
+
+            <Button
+                android:id="@+id/btnDeleteCompany"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="🗑️ Delete"
+                android:backgroundTint="#F44336"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/ratingsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="16dp"
+            android:layout_marginBottom="32dp" />
+        <LinearLayout
+            android:id="@+id/savedCompaniesContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#E8F5E9"
+            android:padding="12dp"
+            android:layout_marginBottom="32dp" />
+
+
+    </LinearLayout>
+</ScrollView>

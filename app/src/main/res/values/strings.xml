@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Job_Portal</string>
+    <string-array name="status_options">
+        <item>Search by status</item>
+        <item>Pending</item>
+        <item>Accepted</item>
+        <item>Rejected</item>
+        <item>Shortlisted</item>
+    </string-array>
+    <string-array name="industry_options">
+        <item>IT</item>
+        <item>Finance</item>
+        <item>Healthcare</item>
+        <item>Manufacturing</item>
+        <item>Education</item>
+        <!-- Add more industries as needed -->
+    </string-array>
+
+    <string-array name="company_size_options">
+        <item>Small (1-50)</item>
+        <item>Medium (51-200)</item>
+        <item>Large (201-500)</item>
+        <item>Enterprise (500+)</item>
+        <item>Startup</item>
+    </string-array>
+    <string-array name="industry_array">
+        <item>Technology</item>
+        <item>Finance</item>
+        <item>Healthcare</item>
+        <item>Manufacturing</item>
+        <item>Education</item>
+        <!-- add more -->
+    </string-array>
+
+    <string-array name="size_array">
+        <item>Small (1-50)</item>
+        <item>Medium (51-200)</item>
+        <item>Large (201-500)</item>
+        <item>Enterprise (500+)</item>
+        <item>Startup</item>
+        <!-- add more -->
+    </string-array>
+    <string-array name="roles_array">
+        <item>All</item>
+        <item>admin</item>
+        <item>jobseeker</item>
+        <item>recruiter</item>
+    </string-array>
+
+    <string-array name="sort_options">
+        <item>Sort by Name (A-Z)</item>
+        <item>Sort by Rating (High → Low)</item>
+    </string-array>
+
+</resources>

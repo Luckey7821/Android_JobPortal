@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Summary Cards -->
+        <TextView android:id="@+id/tvTotalUsers" style="@style/CardStyle"/>
+        <TextView android:id="@+id/tvActiveUsers" style="@style/CardStyle"/>
+        <TextView android:id="@+id/tvRecruiters" style="@style/CardStyle"/>
+        <TextView android:id="@+id/tvSeekers" style="@style/CardStyle"/>
+        <TextView android:id="@+id/tvRecent7Days" style="@style/CardStyle"/>
+        <TextView android:id="@+id/tvRecent1Month" style="@style/CardStyle"/>
+
+        <!-- Filter Section -->
+        <LinearLayout android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp">
+
+            <Spinner android:id="@+id/spinnerRole"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"/>
+
+            <EditText android:id="@+id/etSearch"
+                android:layout_weight="2"
+                android:hint="Search name/email"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"/>
+
+            <Button android:id="@+id/btnSearch"
+                android:text="Search"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- Recycler View -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerUsers"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"/>
+
+    </LinearLayout>
+</ScrollView>

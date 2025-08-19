@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="20dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/tvJobTitle"
+            android:text="Applying for: Job Title"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <EditText android:id="@+id/etCoverLetter" android:hint="Cover Letter" android:minLines="3" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etObjective" android:hint="Objective" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etName" android:hint="Full Name" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etMotherName" android:hint="Mother's Name" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etFatherName" android:hint="Father's Name" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etPhone" android:hint="Phone" android:inputType="phone" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etPresentAddress" android:hint="Present Address" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etPermanentAddress" android:hint="Permanent Address" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etEducation" android:hint="Education" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etSkill" android:hint="Skills" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etExperience" android:hint="Experience" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etCurrentPosition" android:hint="Current Position" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <EditText android:id="@+id/etProjectUrl" android:hint="Project URL (Optional)" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnSubmitApplication"
+            android:text="Submit Application"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#4CAF50"
+            android:textColor="#fff" />
+    </LinearLayout>
+</ScrollView>

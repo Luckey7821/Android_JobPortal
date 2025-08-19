@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Profile Image -->
+        <ImageView
+            android:id="@+id/ivProfile"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center"
+            android:src="@android:drawable/ic_menu_camera"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="16dp" />
+
+        <!-- CV Input Fields -->
+        <EditText android:id="@+id/etName" android:hint="Name" style="@style/CVInputBox"/>
+        <EditText android:id="@+id/etFather" android:hint="Father's Name" style="@style/CVInputBox"/>
+        <EditText android:id="@+id/etMother" android:hint="Mother's Name" style="@style/CVInputBox"/>
+        <EditText android:id="@+id/etPhone" android:hint="Phone" style="@style/CVInputBox"/>
+        <EditText android:id="@+id/etPresent" android:hint="Present Address" style="@style/CVInputBox"/>
+        <EditText android:id="@+id/etPermanent" android:hint="Permanent Address" style="@style/CVInputBox"/>
+        <EditText android:id="@+id/etIntro" android:hint="Short Intro" style="@style/CVInputBox"/>
+        <EditText android:id="@+id/etSkills" android:hint="Skills" style="@style/CVInputBox"/>
+        <EditText android:id="@+id/etEducation" android:hint="Education" style="@style/CVInputBox"/>
+        <EditText android:id="@+id/etExperience" android:hint="Experience" style="@style/CVInputBox"/>
+        <EditText android:id="@+id/etProjectUrl" android:hint="Project URL" style="@style/CVInputBox"/>
+        <EditText android:id="@+id/etNID" android:hint="NID" style="@style/CVInputBox"/>
+        <EditText android:id="@+id/etGender" android:hint="Gender" style="@style/CVInputBox"/>
+        <EditText android:id="@+id/etReligion" android:hint="Religion" style="@style/CVInputBox"/>
+        <EditText android:id="@+id/etNationality" android:hint="Nationality" style="@style/CVInputBox"/>
+
+        <!-- Save Button -->
+        <Button
+            android:id="@+id/btnSave"
+            android:text="Save CV"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="@android:color/holo_blue_dark"
+            android:textColor="@android:color/white" />
+
+        <!-- Rating Display -->
+        <TextView
+            android:id="@+id/tvRating"
+            android:layout_marginTop="16dp"
+            android:text="Rating: "
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- ✅ Required Permissions -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" /> <!-- ✅ Declare optional camera usage to avoid warning -->
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Job_Portal"
+        tools:targetApi="31">
+        <activity
+            android:name=".activities.CompanyManagementActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.JobseekerListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.JobseekerViewCVActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.RecruiterViewCVActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.JobseekerCVActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SystemSettingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.ManageJobsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.ManageUsersActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.ViewCompanyProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.CompanyProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.ViewAllCompanies"
+            android:exported="false" />
+        <activity
+            android:name=".activities.CompanyDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.ApplyActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.MyApplicationsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.SavedJobsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.BrowseJobsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.RecruiterProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.ViewApplicantsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.PostJobActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.ViewProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.JobseekerProfileActivity"
+            android:exported="false" /> <!-- Launcher Activity -->
+        <activity
+            android:name=".activities.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- <activity -->
+        <!-- android:name=".activities.RegistrationActivity" -->
+        <!-- android:exported="true"> -->
+        <!-- <intent-filter> -->
+        <!-- <action android:name="android.intent.action.MAIN" /> -->
+        <!-- <category android:name="android.intent.category.LAUNCHER" /> -->
+        <!-- </intent-filter> -->
+        <!-- </activity> &lt;!&ndash; All other internal activities &ndash;&gt; -->
+        <activity
+            android:name=".activities.RegistrationActivity"
+            android:exported="false" /> <!-- <activity -->
+        <!-- android:name=".activities.LoginActivity" -->
+        <!-- android:exported="false" /> -->
+        <activity
+            android:name=".activities.JobseekerDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.RecruiterDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.AdminDashboardActivity"
+            android:exported="false" /> <!-- Optional: if you're not using MainActivity, you can remove it -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>
