@@ -46,7 +46,7 @@ public class RecruiterViewCVActivity extends AppCompatActivity {
         // Get jobseeker email from intent
         jobseekerEmail = getIntent().getStringExtra("jobseeker_email");
 
-        // ✅ Check if jobseeker email is null
+        //  Check if jobseeker email is null
         if (jobseekerEmail == null || jobseekerEmail.isEmpty()) {
             Toast.makeText(this, "No jobseeker email passed!", Toast.LENGTH_LONG).show();
             finish();

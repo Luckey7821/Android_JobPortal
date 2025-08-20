@@ -49,7 +49,7 @@ public class JobseekerListActivity extends AppCompatActivity {
     }
 
     private void loadJobseekers() {
-        Cursor cursor = db.getAllJobseekers(); // ✅ make sure this method exists
+        Cursor cursor = db.getAllJobseekers(); // make sure this method exists
         if (cursor != null && cursor.moveToFirst()) {
             do {
                 String name = cursor.getString(cursor.getColumnIndexOrThrow("name"));

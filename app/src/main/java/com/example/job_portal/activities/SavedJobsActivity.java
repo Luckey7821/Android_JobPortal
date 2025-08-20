@@ -110,7 +110,7 @@ public class SavedJobsActivity extends AppCompatActivity {
                 job.description = cursor.getString(cursor.getColumnIndexOrThrow("description"));
                 job.company = cursor.getString(cursor.getColumnIndexOrThrow("company"));
                 job.location = cursor.getString(cursor.getColumnIndexOrThrow("location"));
-                // ✅ Add these lines to load additional fields:
+                //  Add these lines to load additional fields:
                 job.category = cursor.getString(cursor.getColumnIndexOrThrow("category"));
                 job.education = cursor.getString(cursor.getColumnIndexOrThrow("education"));
                 job.salary = cursor.getString(cursor.getColumnIndexOrThrow("salary"));

@@ -389,7 +389,7 @@ public void onOpen(SQLiteDatabase db) {
 
 
 
-    // ✅ Insert company details
+    // Insert company details
     public boolean insertCompany(String email, String name, String phone, String website, String industry,
                                  String size, String year, String location, String desc,
                                  String linkedIn, String facebook, String regNo, String rating) {
@@ -412,7 +412,7 @@ public void onOpen(SQLiteDatabase db) {
         return result != -1;
     }
 
-    // ✅ Update company details
+    // Update company details
     public boolean updateCompany(String email, String name, String phone, String website, String industry,
                                  String size, String year, String location, String desc,
                                  String linkedIn, String facebook, String regNo, String rating) {
@@ -434,20 +434,20 @@ public void onOpen(SQLiteDatabase db) {
         return result > 0;
     }
 
-    // ✅ Delete company
+    //  Delete company
     public boolean deleteCompany(String email) {
         SQLiteDatabase db = this.getWritableDatabase();
         int result = db.delete("companies", "email = ?", new String[]{email});
         return result > 0;
     }
 
-    // ✅ Get single recruiter company
+    // Get single recruiter company
     public Cursor getCompanyDetails(String email) {
         SQLiteDatabase db = this.getReadableDatabase();
         return db.rawQuery("SELECT * FROM companies WHERE email = ?", new String[]{email});
     }
 
-    // ✅ Get all companies (for jobseekers)
+    //  Get all companies (for jobseekers)
     public Cursor getAllCompanies() {
         SQLiteDatabase db = this.getReadableDatabase();
         return db.rawQuery("SELECT * FROM companies", null);
@@ -491,8 +491,8 @@ public void onOpen(SQLiteDatabase db) {
         values.put("email", email);
         values.put("password", password);
         values.put("role", role);
-        values.put("status", "active"); // 🆕
-        values.put("registration_date", currentDate); // 🆕
+        values.put("status", "active"); //
+        values.put("registration_date", currentDate); //
         long result = db.insert("users", null, values);
         return result != -1;
     }
@@ -660,7 +660,7 @@ public void onOpen(SQLiteDatabase db) {
                 new String[]{String.valueOf(jobId)}
         );
     }
-    // ✅ Get applicants by recruiter email
+    // Get applicants by recruiter email
 
     public Cursor getApplicantsByRecruiterEmail(String recruiterEmail) {
         SQLiteDatabase db = this.getReadableDatabase();
@@ -766,7 +766,7 @@ public void onOpen(SQLiteDatabase db) {
 
 
 
-    // ✅ Update application status by jobseeker email
+    //  Update application status by jobseeker email
     public boolean updateApplicationStatusByEmail(String jobseekerEmail, String newStatus) {
         SQLiteDatabase db = this.getWritableDatabase();
         ContentValues values = new ContentValues();

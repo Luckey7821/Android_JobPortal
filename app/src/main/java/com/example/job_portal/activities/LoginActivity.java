@@ -56,11 +56,11 @@ public class LoginActivity extends AppCompatActivity {
                 String loggedInEmail = cursor.getString(cursor.getColumnIndexOrThrow("email"));
 
 
-                // ✅ Add SessionManager code here
+                //  Add SessionManager code here
                 SessionManager session = new SessionManager(this);
                 session.createLoginSession(loggedInEmail, role);
 
-                // ✅ Save email in SharedPreferences
+                //  Save email in SharedPreferences
                 SharedPreferences sp = getSharedPreferences("login_session", MODE_PRIVATE);
              SharedPreferences.Editor editor = sp.edit();
               editor.putString("email", loggedInEmail);

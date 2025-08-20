@@ -28,7 +28,7 @@ public class JobseekerDashboardActivity extends AppCompatActivity {
 
 
 
-        // 🔗 Button bindings
+        // Button bindings
         btnViewProfile = findViewById(R.id.btnViewProfile);
         btnEditProfile = findViewById(R.id.btnEditProfile);
 
@@ -44,19 +44,19 @@ public class JobseekerDashboardActivity extends AppCompatActivity {
 
 
 
-        // 🧠 Session email read
+        //  Session email read
       SharedPreferences sp = getSharedPreferences("login_session", MODE_PRIVATE);
      String email = sp.getString("email", "");
 
 
         btnViewProfile.setOnClickListener(v -> {
-            Intent intent = new Intent(this, ViewProfileActivity.class); // ✅ Correct Activity
+            Intent intent = new Intent(this, ViewProfileActivity.class); //  Correct Activity
             intent.putExtra("email", email);
             startActivity(intent);
         });
 
 
-        // ✏️ Edit Profile
+        //  Edit Profile
         btnEditProfile.setOnClickListener(v -> {
             Intent intent = new Intent(this, JobseekerProfileActivity.class);
             intent.putExtra("email", email);
@@ -85,7 +85,7 @@ public class JobseekerDashboardActivity extends AppCompatActivity {
 //        });
 
 
-        // 🚪 Logout
+        //  Logout
         btnLogout.setOnClickListener(v -> {
             sp.edit().clear().apply();
             startActivity(new Intent(this, LoginActivity.class));

@@ -79,7 +79,7 @@ public class RecruiterDashboardActivity extends AppCompatActivity {
 
 
 
-        // 🚪 Logout
+        //  Logout
         btnLogout.setOnClickListener(v -> {
             SharedPreferences sp = getSharedPreferences("login_session", MODE_PRIVATE);
             sp.edit().clear().apply(); // Clear session

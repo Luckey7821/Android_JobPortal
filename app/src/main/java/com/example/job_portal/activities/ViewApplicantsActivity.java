@@ -61,11 +61,11 @@ public class ViewApplicantsActivity extends AppCompatActivity {
         Button btnApplyFilter = findViewById(R.id.btnApplyFilter);
         Button btnClearFilter = findViewById(R.id.btnClearFilter);
 
-        // ✅ Setup custom adapter for spinner with custom layout
+        //  Setup custom adapter for spinner with custom layout
         ArrayAdapter<CharSequence> adapter = ArrayAdapter.createFromResource(
                 this,
                 R.array.status_options,
-                R.layout.spinner_item // 👉 custom XML file for styling the spinner text (you must create it)
+                R.layout.spinner_item //  custom XML file for styling the spinner text (you must create it)
         );
         adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
         spinnerStatus.setAdapter(adapter);
@@ -153,7 +153,7 @@ private void loadApplicants(String recruiterEmail, String statusFilter, String a
         }
         cursor.close();
 
-        adapter = new ViewApplicantsAdapter(this, applicantList, db); // ✅ no jobId
+        adapter = new ViewApplicantsAdapter(this, applicantList, db); //  no jobId
         lvApplicants.setAdapter(adapter);
     }
 

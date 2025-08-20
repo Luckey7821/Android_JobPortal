@@ -100,7 +100,7 @@ public class ViewAllCompanies extends AppCompatActivity {
 
 
             company.setFacebook(cursor.getString(cursor.getColumnIndexOrThrow("facebook")));
-            // 👇 Safe rating retrieval
+            //  Safe rating retrieval
             float rating = 0f;
             int ratingIndex = cursor.getColumnIndex("rating");
             if (ratingIndex != -1 && !cursor.isNull(ratingIndex)) {
